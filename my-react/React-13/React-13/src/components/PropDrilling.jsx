@@ -12,7 +12,7 @@ function PropDrilling() {
 
 export default PropDrilling
 
-function Count({ count }) {
+function Count({ count, setCount }) { //setCount added so it can be passed in the button 
     return (
         <div>
             <h1>count:{count}</h1>
