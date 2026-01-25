@@ -1,8 +1,11 @@
 import React from 'react'
+import Parent from './components/Uni'
 
 function App() {
   return (
-    <div>App</div>
+    <div>
+      <Parent />
+    </div>
   )
 }
 
